@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard — Secure System</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #0a0a0f;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .card {
+            background: #111118;
+            border: 1px solid #222230;
+            border-radius: 16px;
+            padding: 48px 40px;
+            width: 420px;
+            box-shadow: 0 8px 40px rgba(0, 0, 0, 0.4);
+            text-align: center;
+        }
+
+        .icon {
+            font-size: 48px;
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            color: #f0f0ff;
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        .sub {
+            color: #6060a0;
+            font-size: 14px;
+            margin-bottom: 32px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            color: #10b981;
+            padding: 6px 16px;
+            border-radius: 99px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 32px;
+        }
+
+        .info {
+            background: #18181f;
+            border: 1px solid #2a2a3a;
+            border-radius: 10px;
+            padding: 16px 20px;
+            margin-bottom: 24px;
+            text-align: left;
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 6px 0;
+            font-size: 13px;
+        }
+
+        .info-label {
+            color: #6060a0;
+        }
+
+        .info-value {
+            color: #f0f0ff;
+            font-weight: 500;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 28px;
+            background: rgba(239, 68, 68, 0.1);
+            border: 1px solid rgba(239, 68, 68, 0.3);
+            border-radius: 8px;
+            color: #ef4444;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+
+        .btn:hover {
+            background: rgba(239, 68, 68, 0.2);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <div class="icon">🎉</div>
+        <h1>Welcome, {{ username }}!</h1>
+        <p class="sub">You have successfully logged in</p>
+        <div class="badge">✓ Authenticated</div>
+        <div class="info">
+            <div class="info-row">
+                <span class="info-label">Status</span>
+                <span class="info-value">Active Session</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Security</span>
+                <span class="info-value">Brute Force Protected</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Password Storage</span>
+                <span class="info-value">Hashed (Werkzeug)</span>
+            </div>
+        </div>
+        <a href="/logout" class="btn">Sign Out</a>
+    </div>
+</body>
+
+</html>
