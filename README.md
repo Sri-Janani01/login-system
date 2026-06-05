@@ -8,7 +8,6 @@
 [![License](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 
 **📁 Repository:** [github.com/Sri-Janani01/login-system](https://github.com/Sri-Janani01/login-system)
-**📁 Live Demo:** 
 
 ---
 
